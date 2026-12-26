@@ -1,0 +1,13 @@
+import socket
+target = input("Enter IP:  ")
+for port in [21,22,80,135,443,3389]:
+    try:
+        s = socket.socket()
+        s.settimeout(1)
+        s.connect((target,port))
+        s.send(b"hello\r\n")
+        banner =s.recv(1024).decode().strip()
+        print (f"[+] port {port} OPEN -Banner:{banner}")
+        s.close()
+    except:
+        print (f"[-] port {port}  closed")
