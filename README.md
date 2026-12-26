@@ -1,6 +1,6 @@
 A Python Port Scanner
 A fast port scanner built in python using Nmap.it scans a target IP/Host. finds open ports and shows the services running on each ports.
-Built for learning network security and soc fundamentals. Only scan systems you own or have permission to scan like 'scname.nmap.org'.
+Built for learning network security and soc fundamentals. Only scan systems you own or have permission to scan like 'scnme.nmap.org'.
 Scan a single IP or hostname
 Detect open ports
 show services name and state (open/close/filtered)
